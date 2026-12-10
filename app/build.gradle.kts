@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.sam.ultron"
-    compileSdk = 35
+    compileSdk = 34
 
     defaultConfig {
         applicationId = "com.sam.ultron"
